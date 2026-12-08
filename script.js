@@ -29,9 +29,9 @@ let questions = [];
             const newQuestion = document.createElement('div');
             newQuestion.className = 'question';
             newQuestion.innerHTML = `
-                <p>Player 1: Enter a question about Player 2:</p>
+                <p>Player 1: Enter a question about Player :</p>
                 <input type="text" class="questionInput" placeholder="e.g., What’s my favorite dessert?">
-                <p>Player 2: Enter the correct answer:</p>
+                <p>Player 1: Enter the correct answer:</p>
                 <input type="text" class="answerInput" placeholder="e.g., Ice cream">
             `;
             container.appendChild(newQuestion);
@@ -137,9 +137,9 @@ let questions = [];
             document.getElementById('setup').classList.remove('hidden');
             document.getElementById('questionsContainer').innerHTML = `
                 <div class="question">
-                    <p>Player 1: Enter a question about Player 2:</p>
+                    <p>Player 1: Enter a question about Player :</p>
                     <input type="text" class="questionInput" placeholder="e.g., What’s my favorite dessert?">
-                    <p>Player 2: Enter the correct answer:</p>
+                    <p>Player 1: Enter the correct answer:</p>
                     <input type="text" class="answerInput" placeholder="e.g., Ice cream">
                 </div>
             `;
