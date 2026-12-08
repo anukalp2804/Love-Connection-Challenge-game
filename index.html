@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Connection Challenge</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="theme-selector">
+        <label for="theme">🎨 Theme:</label>
+        <select id="theme" onchange="changeTheme()">
+            <option value="red">Red</option>
+            <option value="green">Green</option>
+            <option value="blue">Blue</option>
+            <option value="pink">Pink</option>
+            <option value="purple">Purple</option>
+        </select>
+    </div>
+
+    <h1>Love Connection Challenge</h1>
+    <div id="setup">
+        <div id="questionsContainer">
+            <div class="question">
+                <p>Player 1: Enter a question about Player 2:</p>
+                <input type="text" class="questionInput" placeholder="e.g., What’s my favorite dessert?">
+                <p>Player 2: Enter the correct answer:</p>
+                <input type="text" class="answerInput" placeholder="e.g., Ice cream">
+            </div>
+        </div>
+        <button onclick="addQuestion()" style="background-color: #d32f2f;">Add Another Question</button>
+        <button onclick="removeLastQuestion()" class="remove-btn" style="background-color: #d32f2f;">Remove Last Question</button>
+        <button onclick="startGame()" style="background-color: #d32f2f;">Start Game</button>
+    </div>
+
+    <div id="game" class="hidden">
+        <div class="question" id="currentQuestion">
+            <p id="questionText"></p>
+            <input type="text" id="playerAnswer" placeholder="Your answer">
+            <button onclick="submitAnswer()" style="background-color: #d32f2f;">Submit Answer</button>
+        </div>
+    </div>
+
+    <div id="result" class="hidden">
+        <h2>Game Over!</h2>
+        <p>Your Love Score: <span id="finalScore">0</span>%</p>
+        <p id="resultMessage"></p>
+        <button onclick="restartGame()" style="background-color: #d32f2f;">Play Again</button>
+    </div>
+
+    <audio id="correctSound" src="https://www.soundjay.com/misc/sound-effect-1.mp3"></audio>
+    <audio id="incorrectSound" src="https://www.soundjay.com/misc/sound-effect-2.mp3"></audio>
+</body>
+</html>
